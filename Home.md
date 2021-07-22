@@ -1,1 +1,1 @@
-Welcome to the BrowseMii wiki!
+# Welcome to the wiki for Wiibrowser Lite!
